@@ -1,23 +1,22 @@
-import logo from './logo.svg';
 import './App.css';
-
+import Deleting from './fetchingTopic/delete';
+import FetchingGet from './fetchingTopic/get';
+import PostingData from './fetchingTopic/post';
+import Patching from './fetchingTopic/patch';
+import UserList from './components/UserList';
+import { PostsContext } from './context/PostsContext';
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+     {/* <FetchingGet   /> */}
+     {/* <PostingData    /> */}
+     {/* <Patching   /> */}
+     {/* <Deleting   /> */}
+     {/* <getFetch  /> */}
+     <PostsContext>
+      <UserList  />
+     </PostsContext>
+
     </div>
   );
 }
